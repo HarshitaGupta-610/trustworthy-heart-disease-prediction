@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-learn>=1.3
+xgboost
+lightgbm
+imbalanced-learn
+shap
+matplotlib
+streamlit
+joblib
+pytest
+fastapi
+uvicorn
+httpx

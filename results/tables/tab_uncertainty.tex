@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\caption{Uncertainty and deferral comparison ($\alpha=0.05$, selective accuracy at matched deferral rate)}\label{tab:uncertainty_cmp}
+{\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llcccc@{}}
+\toprule
+Dataset & Method & Cov.\ (nom.) & Defer\% & Sel.\ acc.\ (matched) & AURC \\
+\midrule
+\multirow{4}{*}{UCI Cleveland} & Platt scaling & 0.995 & 85.9 & 0.873 & 0.0818 \\
+ & Isotonic reg. & 0.967 & 56.6 & 0.887 & 0.1124 \\
+ & Disagreement ($\sigma_K$) & n/a & 38.4 & 0.896 & 0.0896 \\
+ & Stacking + ICP & 0.925 & 38.4 & 0.890 & 0.0756 \\
+\midrule
+\multirow{4}{*}{Framingham} & Platt scaling & 1.000 & 99.4 & 0.907 & 0.0897 \\
+ & Isotonic reg. & 0.994 & 88.8 & 0.906 & 0.0934 \\
+ & Disagreement ($\sigma_K$) & n/a & 45.8 & 0.882 & 0.1155 \\
+ & Stacking + ICP & 0.949 & 45.8 & 0.907 & 0.0897 \\
+\botrule
+\end{tabular*}}
+\end{table}

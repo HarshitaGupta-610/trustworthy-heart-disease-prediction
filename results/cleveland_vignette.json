@@ -1,0 +1,58 @@
+{
+  "seed": 0,
+  "alpha": 0.05,
+  "true_label": 1,
+  "p_disease": 0.6679154985726163,
+  "prediction_set": [
+    0,
+    1
+  ],
+  "deferred": true,
+  "drivers": [
+    {
+      "feature": "cp",
+      "value": 3.0,
+      "contribution": -0.2046693271959791,
+      "direction": "lowers risk"
+    },
+    {
+      "feature": "ca",
+      "value": 3.0,
+      "contribution": 0.13902609733086732,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "oldpeak",
+      "value": 2.0,
+      "contribution": 0.10941171074792942,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "thal",
+      "value": 7.0,
+      "contribution": 0.1077108772840748,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "slope",
+      "value": 2.0,
+      "contribution": 0.07890527627276518,
+      "direction": "raises risk"
+    }
+  ],
+  "features": {
+    "age": 49.0,
+    "sex": 1.0,
+    "cp": 3.0,
+    "trestbps": 120.0,
+    "chol": 188.0,
+    "fbs": 0.0,
+    "restecg": 0.0,
+    "thalach": 139.0,
+    "exang": 0.0,
+    "oldpeak": 2.0,
+    "slope": 2.0,
+    "ca": 3.0,
+    "thal": 7.0
+  }
+}

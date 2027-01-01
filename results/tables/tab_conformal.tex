@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\caption{Conformal prediction results for the stacking ensemble (mean over seeds)}\label{tab:conformal}
+{\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lcccccc@{}}
+\toprule
+Dataset & $\alpha$ & Target & Cov. & Set size & Defer\% & Sel.\ acc.\ ($\Delta_{\text{acc}}$) \\
+\midrule
+\multirow{2}{*}{UCI Cleveland} & 0.05 & 0.95 & 0.925$\pm$0.053 & 1.38 & 38.4 & 0.890 (+0.073) \\
+ & 0.10 & 0.90 & 0.897$\pm$0.055 & 1.22 & 22.3 & 0.872 (+0.056) \\
+\midrule
+\multirow{2}{*}{Framingham} & 0.05 & 0.95 & 0.949$\pm$0.008 & 1.46 & 45.8 & 0.907 (+0.059) \\
+ & 0.10 & 0.90 & 0.904$\pm$0.010 & 1.20 & 20.1 & 0.880 (+0.032) \\
+\botrule
+\end{tabular*}}
+\end{table}

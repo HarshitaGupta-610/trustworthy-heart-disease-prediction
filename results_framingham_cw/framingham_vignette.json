@@ -1,0 +1,61 @@
+{
+  "seed": 0,
+  "alpha": 0.05,
+  "true_label": 0,
+  "p_disease": 0.19963618508925385,
+  "prediction_set": [
+    0,
+    1
+  ],
+  "deferred": true,
+  "drivers": [
+    {
+      "feature": "heartRate",
+      "value": 52.0,
+      "contribution": -0.2561278934542548,
+      "direction": "lowers risk"
+    },
+    {
+      "feature": "age",
+      "value": 64.0,
+      "contribution": 0.20418907579790915,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "glucose",
+      "value": 61.0,
+      "contribution": -0.11775611919975892,
+      "direction": "lowers risk"
+    },
+    {
+      "feature": "sysBP",
+      "value": 120.0,
+      "contribution": -0.0986013169257478,
+      "direction": "lowers risk"
+    },
+    {
+      "feature": "diaBP",
+      "value": 75.0,
+      "contribution": -0.06971502133662635,
+      "direction": "lowers risk"
+    }
+  ],
+  "features": {
+    "male": 1.0,
+    "age": 64.0,
+    "education": 1.0,
+    "currentSmoker": 1.0,
+    "cigsPerDay": 8.0,
+    "BPMeds": 0.0,
+    "prevalentStroke": 0.0,
+    "prevalentHyp": 0.0,
+    "diabetes": 0.0,
+    "totChol": 211.0,
+    "sysBP": 120.0,
+    "diaBP": 75.0,
+    "BMI": 18.7,
+    "heartRate": 52.0,
+    "glucose": 61.0,
+    "pulse_pressure": 45.0
+  }
+}

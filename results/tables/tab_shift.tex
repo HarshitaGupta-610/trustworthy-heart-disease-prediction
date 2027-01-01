@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\caption{Cross-dataset transfer under distribution shift ($\alpha=0.05$, target $0.95$)}\label{tab:shift}
+{\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llcccc@{}}
+\toprule
+Schema & Source $\rightarrow$ Target & AUC & Cov. & Set size & Defer\% \\
+\midrule
+\multirow{2}{*}{Clinical (5)} & UCI $\rightarrow$ Framingham & -- & -- & -- & -- \\
+ & Framingham $\rightarrow$ UCI & -- & -- & -- & -- \\
+\midrule
+\multirow{2}{*}{Population (7)} & Framingham $\rightarrow$ BRFSS & -- & -- & -- & -- \\
+ & BRFSS $\rightarrow$ Framingham & -- & -- & -- & -- \\
+\botrule
+\end{tabular*}}
+\end{table}

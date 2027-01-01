@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\caption{Ablation study across datasets ($\alpha=0.05$)}\label{tab:ablation}
+{\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llcccc@{}}
+\toprule
+Dataset & Configuration & AUC & ECE & Cov. & Set size \\
+\midrule
+\multirow{5}{*}{UCI Cleveland} & Best single (rf), no ICP & 0.895 & 0.124 & n/a & n/a \\
+ & Best single + ICP & 0.895 & 0.124 & 0.930 & 1.39 \\
+ & Soft voting + ICP & 0.886 & 0.134 & 0.934 & 1.40 \\
+ & Stacking, no ICP & 0.891 & 0.138 & n/a & n/a \\
+ & Stacking + ICP & 0.891 & 0.138 & 0.925 & 1.38 \\
+\midrule
+\multirow{5}{*}{Framingham} & Best single (lr), no ICP & 0.719 & 0.043 & n/a & n/a \\
+ & Best single + ICP & 0.719 & 0.043 & 0.950 & 1.73 \\
+ & Soft voting + ICP & 0.672 & 0.047 & 0.949 & 1.48 \\
+ & Stacking, no ICP & 0.675 & 0.027 & n/a & n/a \\
+ & Stacking + ICP & 0.675 & 0.027 & 0.949 & 1.46 \\
+\botrule
+\end{tabular*}}
+\end{table}
